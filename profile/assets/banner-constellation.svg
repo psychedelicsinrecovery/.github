@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="t d">
+  <title id="t">Psychedelics In Recovery™</title>
+  <desc id="d">A safe, sacred space to integrate and discuss the role of psychedelics in your recovery journey The picture: 39 stars arrive and join into one constellation. With reduced motion, the finished picture shows at once.</desc>
+  <style>
+    /* Motion only for readers who have not asked for less. Outside this block everything is in its finished state. */
+    @media (prefers-reduced-motion: no-preference) {
+      .draw { stroke-dasharray: 100; animation: draw 2.6s cubic-bezier(.4,0,.2,1) both; }
+      .arrive { animation: arrive .5s ease-out both; }
+      .breathe { transform-box: fill-box; transform-origin: center; animation: breathe 8s steps(48) 3s infinite; }
+      .halo { transform-box: fill-box; transform-origin: center; animation: halo 5s steps(60) 3.6s infinite; }
+    }
+    @keyframes draw { from { stroke-dashoffset: 100 } to { stroke-dashoffset: 0 } }
+    @keyframes arrive { from { opacity: 0 } to { opacity: 1 } }
+    @keyframes breathe { 0%, 100% { transform: scale(1) } 50% { transform: scale(1.07) } }
+    @keyframes halo { 0% { opacity: .55; transform: scale(1) } 70%, 100% { opacity: 0; transform: scale(2.1) } }
+    .halo { opacity: 0 }
+  </style>
+  <defs>
+    <linearGradient id="ground" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1d153a"/><stop offset="1" stop-color="#111126"/></linearGradient>
+    <linearGradient id="line" gradientUnits="userSpaceOnUse" x1="668" y1="0" x2="1160" y2="0"><stop offset="0.00" stop-color="#7c3aed"/><stop offset="0.50" stop-color="#7c55c4"/><stop offset="1.00" stop-color="#baa6e4"/></linearGradient>
+    <linearGradient id="fade" gradientUnits="userSpaceOnUse" x1="620" y1="0" x2="1200" y2="0"><stop offset="0" stop-color="#7c55c4" stop-opacity="0"/><stop offset=".35" stop-color="#7c55c4"/><stop offset="1" stop-color="#baa6e4"/></linearGradient>
+    <clipPath id="card"><rect width="1200" height="260" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#card)">
+    <!-- an opaque ground: the same picture on GitHub's light and dark themes -->
+    <rect width="1200" height="260" fill="url(#ground)"/>
+    <circle class="halo" cx="883.2" cy="137.6" r="13" fill="none" stroke="#baa6e4" stroke-width="2"/>
+    <path class="draw" pathLength="100" d="M883.2 137.6L850.0 163.5" fill="none" stroke="#483278" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="animation-delay:0.30s"/>
+    <path class="draw" pathLength="100" d="M850.0 163.5L817.0 188.4" fill="none" stroke="#483278" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="animation-delay:0.47s"/>
+    <path class="draw" pathLength="100" d="M817.0 188.4L795.4 152.9" fill="none" stroke="#483278" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="animation-delay:0.63s"/>
+    <path class="draw" pathLength="100" d="M795.4 152.9L791.6 115.6" fill="none" stroke="#483278" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="animation-delay:0.80s"/>
+    <path class="draw" pathLength="100" d="M883.2 137.6L889.6 95.5" fill="none" stroke="#483278" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="animation-delay:0.97s"/>
+    <path class="draw" pathLength="100" d="M850.0 163.5L859.0 207.7" fill="none" stroke="#483278" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="animation-delay:1.13s"/>
+    <path class="draw" pathLength="100" d="M859.0 207.7L898.7 193.4" fill="none" stroke="#483278" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="animation-delay:1.30s"/>
+    <path class="draw" pathLength="100" d="M889.6 95.5L920.3 60.1" fill="none" stroke="#483278" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="animation-delay:1.47s"/>
+    <path class="draw" pathLength="100" d="M920.3 60.1L959.5 50.9" fill="none" stroke="#483278" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="animation-delay:1.63s"/>
+    <path class="draw" pathLength="100" d="M959.5 50.9L997.4 59.1" fill="none" stroke="#483278" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="animation-delay:1.80s"/>
+    <path class="draw" pathLength="100" d="M997.4 59.1L1040.3 44.7" fill="none" stroke="#483278" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="animation-delay:1.96s"/>
+    <path class="draw" pathLength="100" d="M1040.3 44.7L1059.1 81.0" fill="none" stroke="#483278" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="animation-delay:2.13s"/>
+    <path class="draw" pathLength="100" d="M1059.1 81.0L1099.8 100.0" fill="none" stroke="#483278" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="animation-delay:2.30s"/>
+    <path class="draw" pathLength="100" d="M1099.8 100.0L1137.8 116.9" fill="none" stroke="#483278" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="animation-delay:2.46s"/>
+    <path class="draw" pathLength="100" d="M1099.8 100.0L1133.3 74.6" fill="none" stroke="#483278" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="animation-delay:2.63s"/>
+    <path class="draw" pathLength="100" d="M1099.8 100.0L1069.6 133.6" fill="none" stroke="#483278" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="animation-delay:2.80s"/>
+    <path class="draw" pathLength="100" d="M1069.6 133.6L1107.1 154.0" fill="none" stroke="#483278" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="animation-delay:2.96s"/>
+    <path class="draw" pathLength="100" d="M1107.1 154.0L1102.8 190.9" fill="none" stroke="#483278" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="animation-delay:3.13s"/>
+    <path class="draw" pathLength="100" d="M1107.1 154.0L1144.3 172.8" fill="none" stroke="#483278" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="animation-delay:3.30s"/>
+    <path class="draw" pathLength="100" d="M1133.3 74.6L1100.5 43.4" fill="none" stroke="#483278" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="animation-delay:3.46s"/>
+    <path class="draw" pathLength="100" d="M1102.8 190.9L1057.8 202.5" fill="none" stroke="#483278" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="animation-delay:3.63s"/>
+    <path class="draw" pathLength="100" d="M1057.8 202.5L1025.4 172.9" fill="none" stroke="#483278" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="animation-delay:3.80s"/>
+    <path class="draw" pathLength="100" d="M1025.4 172.9L1001.0 206.2" fill="none" stroke="#483278" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="animation-delay:3.96s"/>
+    <path class="draw" pathLength="100" d="M1001.0 206.2L969.5 187.7" fill="none" stroke="#483278" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="animation-delay:4.13s"/>
+    <path class="draw" pathLength="100" d="M969.5 187.7L982.6 144.3" fill="none" stroke="#483278" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="animation-delay:4.30s"/>
+    <path class="draw" pathLength="100" d="M982.6 144.3L1013.5 116.8" fill="none" stroke="#483278" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="animation-delay:4.46s"/>
+    <path class="draw" pathLength="100" d="M982.6 144.3L936.3 151.2" fill="none" stroke="#483278" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="animation-delay:4.63s"/>
+    <path class="draw" pathLength="100" d="M791.6 115.6L839.1 115.3" fill="none" stroke="#483278" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="animation-delay:4.80s"/>
+    <path class="draw" pathLength="100" d="M839.1 115.3L847.7 70.0" fill="none" stroke="#483278" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="animation-delay:4.96s"/>
+    <path class="draw" pathLength="100" d="M795.4 152.9L758.5 185.7" fill="none" stroke="#483278" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="animation-delay:5.13s"/>
+    <path class="draw" pathLength="100" d="M982.6 144.3L953.4 104.3" fill="none" stroke="#483278" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="animation-delay:5.29s"/>
+    <path class="draw" pathLength="100" d="M791.6 115.6L741.8 119.6" fill="none" stroke="#483278" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="animation-delay:5.46s"/>
+    <path class="draw" pathLength="100" d="M741.8 119.6L704.9 154.1" fill="none" stroke="#483278" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="animation-delay:5.63s"/>
+    <path class="draw" pathLength="100" d="M704.9 154.1L683.8 196.9" fill="none" stroke="#483278" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="animation-delay:5.79s"/>
+    <path class="draw" pathLength="100" d="M704.9 154.1L682.1 106.5" fill="none" stroke="#483278" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="animation-delay:5.96s"/>
+    <path class="draw" pathLength="100" d="M741.8 119.6L726.2 67.7" fill="none" stroke="#483278" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="animation-delay:6.13s"/>
+    <path class="draw" pathLength="100" d="M726.2 67.7L691.7 40.2" fill="none" stroke="#483278" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="animation-delay:6.29s"/>
+    <path class="draw" pathLength="100" d="M847.7 70.0L792.7 57.3" fill="none" stroke="#483278" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="animation-delay:6.46s"/>
+    <circle class="arrive" style="animation-delay:0.15s" cx="883.2" cy="137.6" r="8.0" fill="#7c55c4"/>
+    <circle class="arrive" style="animation-delay:0.33s" cx="704.9" cy="154.1" r="6.3" fill="#baa6e4"/>
+    <circle class="arrive" style="animation-delay:0.52s" cx="969.5" cy="187.7" r="5.7" fill="#baa6e4"/>
+    <circle class="arrive" style="animation-delay:0.70s" cx="953.4" cy="104.3" r="4.2" fill="#baa6e4"/>
+    <circle class="arrive" style="animation-delay:0.88s" cx="1102.8" cy="190.9" r="4.6" fill="#baa6e4"/>
+    <circle class="arrive" style="animation-delay:1.07s" cx="1025.4" cy="172.9" r="3.8" fill="#baa6e4"/>
+    <circle class="arrive" style="animation-delay:1.25s" cx="726.2" cy="67.7" r="4.0" fill="#baa6e4"/>
+    <circle class="arrive" style="animation-delay:1.43s" cx="817.0" cy="188.4" r="4.7" fill="#baa6e4"/>
+    <circle class="arrive" style="animation-delay:1.62s" cx="791.6" cy="115.6" r="6.3" fill="#baa6e4"/>
+    <circle class="arrive" style="animation-delay:1.80s" cx="1100.5" cy="43.4" r="4.5" fill="#baa6e4"/>
+    <circle class="arrive" style="animation-delay:1.98s" cx="1137.8" cy="116.9" r="4.0" fill="#baa6e4"/>
+    <circle class="arrive" style="animation-delay:2.16s" cx="1069.6" cy="133.6" r="3.7" fill="#baa6e4"/>
+    <circle class="arrive" style="animation-delay:2.35s" cx="997.4" cy="59.1" r="3.0" fill="#baa6e4"/>
+    <circle class="arrive" style="animation-delay:2.53s" cx="847.7" cy="70.0" r="4.3" fill="#baa6e4"/>
+    <circle class="arrive" style="animation-delay:2.71s" cx="758.5" cy="185.7" r="3.2" fill="#baa6e4"/>
+    <circle class="arrive" style="animation-delay:2.90s" cx="1013.5" cy="116.8" r="6.1" fill="#baa6e4"/>
+    <circle class="arrive" style="animation-delay:3.08s" cx="898.7" cy="193.4" r="4.9" fill="#baa6e4"/>
+    <circle class="arrive" style="animation-delay:3.26s" cx="920.3" cy="60.1" r="3.3" fill="#baa6e4"/>
+    <circle class="arrive" style="animation-delay:3.45s" cx="792.7" cy="57.3" r="6.4" fill="#baa6e4"/>
+    <circle class="arrive" style="animation-delay:3.63s" cx="1059.1" cy="81.0" r="3.5" fill="#baa6e4"/>
+    <circle class="arrive" style="animation-delay:3.81s" cx="682.1" cy="106.5" r="5.6" fill="#baa6e4"/>
+    <circle class="arrive" style="animation-delay:4.00s" cx="741.8" cy="119.6" r="3.0" fill="#baa6e4"/>
+    <circle class="arrive" style="animation-delay:4.18s" cx="936.3" cy="151.2" r="6.3" fill="#baa6e4"/>
+    <circle class="arrive" style="animation-delay:4.36s" cx="683.8" cy="196.9" r="5.7" fill="#baa6e4"/>
+    <circle class="arrive" style="animation-delay:4.55s" cx="839.1" cy="115.3" r="6.0" fill="#baa6e4"/>
+    <circle class="arrive" style="animation-delay:4.73s" cx="1144.3" cy="172.8" r="4.3" fill="#baa6e4"/>
+    <circle class="arrive" style="animation-delay:4.91s" cx="1057.8" cy="202.5" r="4.8" fill="#baa6e4"/>
+    <circle class="arrive" style="animation-delay:5.10s" cx="1133.3" cy="74.6" r="5.8" fill="#baa6e4"/>
+    <circle class="arrive" style="animation-delay:5.28s" cx="850.0" cy="163.5" r="5.5" fill="#baa6e4"/>
+    <circle class="arrive" style="animation-delay:5.46s" cx="1099.8" cy="100.0" r="5.5" fill="#baa6e4"/>
+    <circle class="arrive" style="animation-delay:5.64s" cx="889.6" cy="95.5" r="3.5" fill="#baa6e4"/>
+    <circle class="arrive" style="animation-delay:5.83s" cx="691.7" cy="40.2" r="3.3" fill="#baa6e4"/>
+    <circle class="arrive" style="animation-delay:6.01s" cx="1040.3" cy="44.7" r="6.1" fill="#baa6e4"/>
+    <circle class="arrive" style="animation-delay:6.19s" cx="982.6" cy="144.3" r="3.3" fill="#baa6e4"/>
+    <circle class="arrive" style="animation-delay:6.38s" cx="959.5" cy="50.9" r="5.9" fill="#baa6e4"/>
+    <circle class="arrive" style="animation-delay:6.56s" cx="795.4" cy="152.9" r="6.4" fill="#baa6e4"/>
+    <circle class="arrive" style="animation-delay:6.74s" cx="859.0" cy="207.7" r="6.2" fill="#baa6e4"/>
+    <circle class="arrive" style="animation-delay:6.93s" cx="1001.0" cy="206.2" r="4.3" fill="#baa6e4"/>
+    <circle class="arrive" style="animation-delay:7.11s" cx="1107.1" cy="154.0" r="4.0" fill="#baa6e4"/>
+    <rect x="0.0" y="248" width="300.5" height="12" fill="#3b1f6e"/><rect x="300.0" y="248" width="300.5" height="12" fill="#7c3aed"/><rect x="600.0" y="248" width="300.5" height="12" fill="#5b2bb5"/><rect x="900.0" y="248" width="300.5" height="12" fill="#ede9fe"/>
+    <g font-family="Helvetica Neue, Helvetica, Arial, sans-serif"><text x="56" y="66.7" fill="#9373ce" font-size="15" font-weight="700" letter-spacing=".6">PIR®</text><text x="56" y="115.0" fill="#ede9fe" font-size="42" font-weight="700" letter-spacing="-.5">Psychedelics In Recovery™</text><text x="56" y="155.9" fill="#d0cbe3" font-size="23">A safe, sacred space to integrate and discuss the</text><text x="56" y="186.7" fill="#d0cbe3" font-size="23">role of psychedelics in your recovery journey</text></g>
+  </g>
+</svg>
