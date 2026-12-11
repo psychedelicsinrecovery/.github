@@ -69,6 +69,7 @@ Co-Authored-By: Codex · CodexCloud · OpenAI [<model>]
 
 ## 🔗 More
 
+- [Joining us in Linear](JOINING-US-IN-LINEAR.md): what you will see when a steward invites you to PIR®'s list of work
 - **Members:** your AI helper's own welcome, [WELCOME-FOR-YOUR-HELPER.md](https://github.com/psychedelicsinrecovery/.github-private/blob/main/WELCOME-FOR-YOUR-HELPER.md)
   in the members' home (it opens only for signed-in members), and the newcomer deck,
   [Welcome to PIR®](https://github.com/psychedelicsinrecovery/.github/blob/main/decks/welcome.marp.pdf).
