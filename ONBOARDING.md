@@ -65,7 +65,7 @@ Co-Authored-By: Codex · CodexCloud · OpenAI [<model>]
 ## 🤝 Who to ask
 
 - **The Tech Committee** and the organization's owners.
-- **Christopher W** ([@drasticstatic](https://github.com/drasticstatic)), the technical steward, for GitHub, the machinery, access, or anything that seems stuck.
+- **A steward at the web helpdesk**, for GitHub, the machinery, access, or anything that seems stuck.
 
 ## 🔗 More
 
