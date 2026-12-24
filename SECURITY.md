@@ -22,7 +22,8 @@ A typo, a broken link or an ordinary bug is not a security problem: an issue is 
 
 ## How to report it privately
 
-1. **Write through [PIR®'s contact page](https://www.psychedelicsinrecovery.org/contact/).** Say first only that you have something private to report.
+1. **Email info@psychedelicsinrecovery.org, or write through [PIR®'s contact page](https://www.psychedelicsinrecovery.org/contact/).** Say first only that
+   you have something private to report.
 2. If the repository's **Security** tab offers **Report a vulnerability**, you may use that instead: only the
    people who look after the repository see what you write. That button is not on every repository here yet.
 3. If neither works for you, open an issue that says only "I have something private to report", with **no details**.
